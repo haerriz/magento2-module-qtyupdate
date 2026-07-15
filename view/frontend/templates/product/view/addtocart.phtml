@@ -29,7 +29,7 @@ if ($_product->isSaleable()) :?>
                 }
             }
             </script>
-            <input type="hidden" name="qty" id="qty" maxlength="12" value="<?= $block->getProductDefaultQty() * 1 ?>" class="input-text qty" />
+            <input type="number" name="qty" id="qty" min="0" value="<?= $block->getProductDefaultQty() * 1 ?>" title="<?= $block->escapeHtmlAttr(__('Qty')) ?>" class="input-text qty" data-validate="<?= $block->escapeHtmlAttr(json_encode($block->getQuantityValidators())) ?>" style="display:none;" />
         </div>
         <?php endif; ?>
         <div class="actions">
