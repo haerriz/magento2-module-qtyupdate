@@ -29,7 +29,7 @@ define([
                 if (self.inputId) {
                     var $input = $('#' + self.inputId);
                     if ($input.length && $input.val() != newValue) {
-                        $input.val(newValue).trigger('change');
+                        $input.val(newValue).trigger('input').trigger('change');
                         
                         // If this is in the cart, trigger the update cart action
                         if (self.cartItemId) {
