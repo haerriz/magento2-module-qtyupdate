@@ -99,8 +99,8 @@ $canApplyMsrp = $helper->isShowBeforeOrderConfirm($product) && $helper->isMinima
                     <label for="cart-<?= $block->escapeHtmlAttr($_item->getId()) ?>-qty">
                         <span class="label"><?= $block->escapeHtml(__('Qty')) ?></span>
                     </label>
-                    <div class="control qty-update-wrapper" style="display: inline-flex; align-items: center; border: 1px solid #ccc; border-radius: 4px; overflow: hidden;" data-mage-init='{"Haerriz_QtyUpdate/js/cart-ajax": {}}'>
-                        <button type="button" class="action minus" style="background: #f4f4f4; border: none; padding: 10px 15px; font-weight: bold; cursor: pointer; color: #333;">-</button>
+                    <div class="control qty-update-wrapper" style="display: inline-flex; align-items: stretch; border: 1px solid #ccc; border-radius: 4px; overflow: hidden; height: 36px; margin: 0 auto;" data-mage-init='{"Haerriz_QtyUpdate/js/cart-ajax": {}}'>
+                        <button type="button" class="action minus" style="background: #f4f4f4; border: none; padding: 0 12px; margin: 0; font-weight: bold; cursor: pointer; color: #333; height: 100%; display: flex; align-items: center; justify-content: center; line-height: 1;">-</button>
                         <input id="cart-<?= $block->escapeHtmlAttr($_item->getId()) ?>-qty"
                                name="cart[<?= $block->escapeHtmlAttr($_item->getId()) ?>][qty]"
                                data-cart-item-id="<?= $block->escapeHtmlAttr($_item->getSku()) ?>"
@@ -113,8 +113,8 @@ $canApplyMsrp = $helper->isShowBeforeOrderConfirm($product) && $helper->isMinima
                                class="input-text qty"
                                data-validate="{required:true,'validate-greater-than-zero':true}"
                                data-item-qty="<?= $block->escapeHtmlAttr($block->getQty()) ?>"
-                               data-role="cart-item-qty" style="width: 50px; text-align: center; border: none; padding: 10px 0; border-left: 1px solid #ccc; border-right: 1px solid #ccc; -moz-appearance: textfield;"/>
-                        <button type="button" class="action plus" style="background: #f4f4f4; border: none; padding: 10px 15px; font-weight: bold; cursor: pointer; color: #333;">+</button>
+                               data-role="cart-item-qty" style="width: 50px; height: 100%; text-align: center; border: none; border-left: 1px solid #ccc; border-right: 1px solid #ccc; -moz-appearance: textfield; margin: 0; padding: 0; outline: none; box-shadow: none; border-radius: 0;"/>
+                        <button type="button" class="action plus" style="background: #f4f4f4; border: none; padding: 0 12px; margin: 0; font-weight: bold; cursor: pointer; color: #333; height: 100%; display: flex; align-items: center; justify-content: center; line-height: 1;">+</button>
                     </div>
                 </div>
             </div>

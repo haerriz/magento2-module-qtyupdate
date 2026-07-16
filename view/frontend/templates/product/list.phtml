@@ -1,3 +1,97 @@
+
+<style>
+@media (max-width: 767px) {
+    /* PLP Mobile UI Fixes */
+    ol.product-items {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: space-between !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    ol.product-items > li.product-item {
+        width: 49% !important;
+        max-width: 49% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        margin-bottom: 20px !important;
+        float: none !important;
+        clear: none !important;
+    }
+    .product-item-info {
+        width: 100% !important;
+        flex: 1 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+    }
+    .product-item-details {
+        display: flex !important;
+        flex-direction: column !important;
+        flex: 1 !important;
+    }
+    .product-item-inner {
+        margin-top: auto !important;
+    }
+    .product-item-actions {
+        margin-top: auto !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .actions-primary {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+    .actions-primary form {
+        width: 100% !important;
+    }
+    .action.tocart.primary {
+        width: 100% !important;
+        border-radius: 4px !important;
+        background-color: #006400 !important;
+        border-color: #006400 !important;
+        color: #ffffff !important;
+        padding: 10px !important;
+        text-align: center !important;
+        opacity: 1 !important; /* Fix disabled blue button visual glitch */
+    }
+    .action.tocart.primary:disabled {
+        opacity: 0.5 !important;
+    }
+    .field.qty {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+    .qty-update-wrapper {
+        display: flex !important;
+        align-items: center !important;
+        border: 1px solid #ccc !important;
+        border-radius: 4px !important;
+        overflow: hidden !important;
+        width: auto !important;
+    }
+    .qty-update-wrapper .action.minus,
+    .qty-update-wrapper .action.plus {
+        padding: 5px 8px !important;
+        background: #f4f4f4 !important;
+    }
+    .qty-update-wrapper .input-text.qty {
+        width: 32px !important;
+        padding: 5px 0 !important;
+        border: none !important;
+        border-left: 1px solid #ccc !important;
+        border-right: 1px solid #ccc !important;
+    }
+}
+</style>
 <?php
 /**
  * Copyright © Magento, Inc. All rights reserved.

@@ -9,20 +9,21 @@ define([
     return Component.extend({
         defaults: {
             template: 'Haerriz_QtyUpdate/qty-update',
-            qty: ko.observable(1),
             minQty: 1,
             maxQty: 10000,
             inputId: '',
             cartItemId: null
         },
 
+        initObservable: function () {
+            this._super();
+            this.qty = ko.observable(this.initialQty || 1);
+            return this;
+        },
+
         initialize: function () {
             this._super();
             var self = this;
-            
-            if (this.initialQty) {
-                this.qty(this.initialQty);
-            }
 
             // Sync with input field if defined
             this.qty.subscribe(function (newValue) {
